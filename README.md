@@ -66,9 +66,9 @@ chmod +x run.sh
 実際には以下のように実行されます。
 
 ```bash
-scp -r test.sh server01:/tmp
-scp -r test.sh server02:/tmp
-scp -r test.sh server03:/tmp
+scp -pr test.sh server01:/tmp
+scp -pr test.sh server02:/tmp
+scp -pr test.sh server03:/tmp
 ```
 
 ---
@@ -82,9 +82,9 @@ scp -r test.sh server03:/tmp
 実際には以下のように実行されます。
 
 ```bash
-scp -r scripts/ server01:/tmp
-scp -r scripts/ server02:/tmp
-scp -r scripts/ server03:/tmp
+scp -pr scripts/ server01:/tmp
+scp -pr scripts/ server02:/tmp
+scp -pr scripts/ server03:/tmp
 ```
 
 ---
